@@ -1,6 +1,6 @@
 CCS Drama Club Website
 ======================
-Built with [Bootstrap](http://getbootstrap.com) to enable the best viewing experience on mobile devices.
+Built with [Bootstrap](http://getbootstrap.com) (version 3.3.4 included in the template) to enable the best viewing experience on mobile devices.
 
 Outline
 -------
