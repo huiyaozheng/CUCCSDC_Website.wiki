@@ -27,3 +27,13 @@ History of the club, committee members, contacts.
 - Join us - joinus.html
 
 Introduction of positions and the recruitment cycle.
+
+Functions
+=========
+- Mailing list
+
+possibly use [srcf](https://www.srcf.net)'s mailing list.
+
+- Follow us
+
+Facebook link
