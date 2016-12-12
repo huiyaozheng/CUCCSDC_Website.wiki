@@ -1,0 +1,29 @@
+CCS Drama Club Website
+======================
+Built with Bootstrap to enable the best viewing experience on mobile devices.
+
+Outline
+-------
+- Home - index.html
+
+Display the upcoming play. (carousel of photos)
+
+- Upcoming - upcoming.html
+
+Information about the upcoming play. Plots, interviews etc.
+
+- Past plays - archives.html
+
+Archive of past plays. Plots, videos etc.
+
+- Ticketing - ticketing.html
+
+Show the link to the ticketing system and T&C.
+
+- About us - about.html
+
+History of the club, committee members, contacts.
+
+- Join us - joinus.html
+
+Introduction of positions and the recruitment cycle.
