@@ -1,10 +1,10 @@
 Society name: CU Chinese Cultural Society Drama Club
+
 Mailing list: cuccsdc-publicity
 
 To connect to SRCF desktop, use BASH command
 
-ssh CRSID@shell.srcf.net
-
+ssh CRSID@shell.srcf.net  
 
 To upload files, use BASH command
 
