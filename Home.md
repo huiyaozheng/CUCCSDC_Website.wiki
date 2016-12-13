@@ -2,6 +2,8 @@ CCS Drama Club Website
 ======================
 Built with [Bootstrap](http://getbootstrap.com) (version 3.3.4 included in the template) to enable the best viewing experience on mobile devices.
 
+Website now hosted on [SRCF]() http://cuccsdc.soc.srcf.net/
+
 Outline
 -------
 - Home - index.html
