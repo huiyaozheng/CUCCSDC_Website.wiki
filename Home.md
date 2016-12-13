@@ -32,8 +32,8 @@ Functions
 =========
 - Mailing list
 
-possibly use [srcf](https://www.srcf.net)'s mailing list.
+Use [srcf](https://www.srcf.net)'s mailing list.
 
 - Follow us
 
-Facebook link
+Facebook iframe plugin
