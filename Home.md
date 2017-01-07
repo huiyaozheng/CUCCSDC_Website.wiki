@@ -4,6 +4,8 @@ Built with [Bootstrap](http://getbootstrap.com) (version 3.3.4 included in the t
 
 Website now hosted on [SRCF](Hosting with SRCF) http://cuccsdc.soc.srcf.net/
 
+[Guide]() to add a new archived play
+
 Outline
 -------
 - Home - index.html
