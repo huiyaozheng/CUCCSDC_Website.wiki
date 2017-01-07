@@ -10,4 +10,4 @@ To upload files, use BASH command
 ```
 scp local_file_path CRSID@files.srcf.net:/home/CRSID/cuccsdc/public_html
 ```
-To upload a folder, add option -r
+To upload a folder, add option '-r'
