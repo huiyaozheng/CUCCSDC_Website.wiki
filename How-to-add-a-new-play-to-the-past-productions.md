@@ -2,11 +2,12 @@
 
 + Modify index.html
 
-Find the 'Past Productions' part. Copy and paste in front another `<div class="col-sm-6 col-xs-12">...</div>` component. Change the image links and relevant data.
-
+Find the 'Past Productions' part. Copy and paste in front another `<div class="col-sm-6 col-xs-12">...</div>` component. Change the image links and relevant data. Delete the oldest one as showing 2 plays will be optimal.
 
 + Modify archives.html
 
+Follow the similar procedure as index.html
+
 + Add the page for the play
 
-Duplicate any existing `<Year>_<Month>.html` and rename. Change the image links and relevant data in the page.
+Duplicate one of any existing `<Year>_<Month>.html` and rename it. Change the image links and relevant data in the page.
