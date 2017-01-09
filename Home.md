@@ -20,7 +20,7 @@ Information about the upcoming play. Plots, interviews etc.
 
 Archive of past plays. Plots, photos and video links. etc.
 
-Each play is in the form of a standalone page named <Year>_<Month>.html. This plug-in style minimises page dependence.
+Each play is in the form of a standalone page named `<Year>_<Month>.html`. This plug-in style minimises page dependence.
 
 - Ticketing - ticketing.html
 
