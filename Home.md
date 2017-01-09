@@ -10,7 +10,7 @@ Outline
 -------
 - Home - index.html
 
-Display the upcoming play. (carousel of photos)
+Display the upcoming play, a showcase of some past productions and link to contacts.
 
 - Upcoming - upcoming.html
 
@@ -18,7 +18,9 @@ Information about the upcoming play. Plots, interviews etc.
 
 - Past plays - archives.html
 
-Archive of past plays. Plots, videos etc.
+Archive of past plays. Plots, photos and video links. etc.
+
+Each play is in the form of a standalone page named <Year>_<Month>.html. This plug-in style minimises page dependence.
 
 - Ticketing - ticketing.html
 
@@ -26,7 +28,7 @@ Show the link to the ticketing system and T&C.
 
 - About us - about.html
 
-History of the club, committee members, contacts.
+History of the club, contacts.
 
 - Join us - joinus.html
 
