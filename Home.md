@@ -32,7 +32,9 @@ History of the club, contacts.
 
 - Join us - joinus.html
 
-Introduction of positions and the recruitment cycle.
+Introduction of positions and the recruitment cycle. The recruitment information page is `recruiting.html`.
+
+Most of the CSS styles can be found in `/css/main.css`.
 
 Functions
 =========
