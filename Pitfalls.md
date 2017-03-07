@@ -1,0 +1,1 @@
+- When embedding a link to Google Forms, using the long link instead of the shortened one to avoid being blocked by WeChat browser.
