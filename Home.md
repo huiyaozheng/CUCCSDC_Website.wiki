@@ -36,12 +36,3 @@ Introduction of positions and the recruitment cycle. The recruitment information
 
 Most of the CSS styles can be found in `/css/main.css`.
 
-Functions
-=========
-- Mailing list
-
-Use [srcf](https://www.srcf.net)'s mailing list.
-
-- Follow us
-
-Facebook iframe plugin
