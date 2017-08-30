@@ -2,7 +2,7 @@
 
 + Modify index.html
 
-Find the 'Past Productions' part. Copy and paste in front another `<div class="col-sm-6 col-xs-12">...</div>` component. Change the image links and relevant data. Delete the oldest one as showing 2 plays will be optimal.
+Find the 'Past Productions' part. Copy and paste in front another `<div class="card mt-2 mb-2">...</div>` component in the `<div class="card-deck">...<div>`. Change the image links and relevant data. Delete the oldest one as showing 2 plays will be optimal.
 
 + Modify archives.html
 
