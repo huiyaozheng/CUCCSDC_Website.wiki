@@ -1,0 +1,1 @@
+In `index.html`, a banner is available to display ticketing / recruitment link. It is commented out during normal time.
