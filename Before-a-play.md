@@ -33,3 +33,7 @@ Find the 'Past Productions' part. Copy and paste in front another `<div class="c
   - Update introduction of the play
 
   - Update links in ``<option>`` in ``<select>``
+
+- In ``index.html``
+
+  - Uncomment the banner and update the text
