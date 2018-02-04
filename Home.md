@@ -1,6 +1,6 @@
 CUCCS Chinese Drama Club Website
 ======================
-Built with [Bootstrap](http://getbootstrap.com) (version v4.0.0-beta with Bootstrap CDN) to enable the best viewing experience on mobile devices.
+Built with [Bootstrap](http://getbootstrap.com) (version v4.0.0 with Bootstrap CDN) to enable the best viewing experience on mobile devices.
 
 Website now hosted on [SRCF](Hosting with SRCF) https://cuccsdc.soc.srcf.net/
 
