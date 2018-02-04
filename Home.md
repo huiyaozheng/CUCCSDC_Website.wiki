@@ -14,7 +14,7 @@ Display the upcoming play, a showcase of some past productions and link to conta
 
 - Upcoming - `upcoming.html`
 
-Information about the upcoming play. Plots, interviews etc. After the play ends and before the next play, change the reference to this page as 'Recent play'. See Upcoming-OR-Recent-Play-page
+Information about the upcoming play. Plots, interviews etc. After the play ends and before the next play, change the reference to this page as 'Recent play'. See [here](Upcoming-OR-Recent-Play-page).
 
 - Past plays - `archives.html`
 
