@@ -1,0 +1,1 @@
+The page ``upcoming.html`` serves dual purposes. Before a play, it shows "即将上演 Upcoming". After a play concludes, it is switched to "最近作品 Recent play".
