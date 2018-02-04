@@ -17,4 +17,19 @@ Find the 'Past Productions' part. Copy and paste in front another `<div class="c
 ## Put up the new play
 - Create a folder under /images named as `<Year>_<Month>` and put all the photos of the play into the folder.
 
+- ``upcoming.html`` should contain information of the previous play. Update all text, images and links in place. Change its name to "即将上演 Upcoming".
+
+- Update nav-bar in all pages (from "最近作品 Recent play" to "即将上演 Upcoming").
+
+- Update ``mainJumbotron`` in ``index.html`` with new images, text and link.
+
+- Update ``#mainJumbotron.background`` in ``/CSS/CUCCSDC/css`` with the new image link.
+
 ## Ticketing information
+- In ``ticketing.html``
+
+  - Uncomment everything
+
+  - Update introduction of the play
+
+  - Update links in ``<option>`` in ``<select>``
