@@ -12,6 +12,6 @@
 
 - Miscellaneous
 
-  - [Hosting with SRCF](Hosting with srcf)
+  - [Hosting with SRCF](Hosting-with-srcf)
 
   - [Pitfalls]()
