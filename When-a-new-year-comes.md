@@ -1,0 +1,1 @@
+Replace all copyright information in the footer with the correct year.
